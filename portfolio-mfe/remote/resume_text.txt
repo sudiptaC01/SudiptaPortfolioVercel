@@ -1,0 +1,186 @@
+Mr. SUDIPTA CHAKRABORTY
+Azure Cloud Developer | Cloud Solution Engineer | Generative AI Developer | Hyderabad, India | +91 9960465324 | sudipta89chakraborty@gmail.com | linkedin.com/in/chakrabortysudipta
+PROFESSIONAL SUMMARY
+Azure Cloud Developer with 14 years building enterprise cloud-native applications across Microsoft, Siemens, IBM. Expert in designing and implementing scalable Azure cloud solutions, leading feature delivery across full-stack applications, and delivering 1M+ annual cost optimization through infrastructure modernization. Specialized in cloud development patterns (microservices, event-driven, serverless), generative AI integration (Azure Open AI, Semantic Kernel), and DevOps automation. Microsoft Certified Professional with proven track record: led hackathon-winning teams (2021, 2023), trained 425+ engineers in Gen AI, and developed resilient applications for energy, real estate, and telecom verticals.
+CORE COMPETENCIES
+Full Stack Development
+End-to-end application development (backend + frontend), C# .NET Core (10+ years), React
+TypeScript, RESTful & GraphQL APIs, Microservices implementation, Serverless architecture (Azure Functions), Cloud-native application design
+Azure Cloud & PaaS
+Azure Function Apps & Logic Apps, App Services & Web Apps, Azure Storage (Blobs, Queues, Tables, Data Lake), Azure SQL & Cosmos DB, Event Hub, Service Bus, Event Grid, APIM, AKS container orchestration, Azure DevOps, Azure Monitor & Application Insights, Azure Entra ID (IAM)
+Backend Technologies
+C# .NET Core/Framework (10+ years), Entity Framework, Web API/REST design, asynchronous programming (async/await), background job processing, database optimization (Azure SQL, Cosmos DB), messaging patterns (Service Bus, Event Hub), caching strategies (Redis)
+AI & Automation
+Azure Open AI & GPT models, Semantic Kernel, Retrieval-Augmented Generation (RAG), prompt engineering, AI-driven automation, natural language processing integration
+DevOps & Infrastructure
+Azure DevOps (Pipelines, Boards, Repos), CI/CD automation, Infrastructure as Code (Terraform, ARM Templates), Docker & containerization, AKS deployment, environment management, monitoring & diagnostics
+Frontend Technologies
+React, TypeScript, JavaScript (ES6+), HTML5/CSS3, responsive UI design, state management, component-based architecture, performance optimization, modern frontend tooling like Vite.
+Leadership & Collaboration
+Technical mentorship (trained 425+ engineers), cross-functional team coordination, stakeholder communication, Agile/SAFe methodologies, code review leadership, architectural guidance
+PROFESSIONAL EXPERIENCE
+Staff Software Engineer (Full Stack Developer) | Newmark | Hyderabad | June 2025 – Present
+Impact: Building end-to-end Commercial Real Estate analytics platform delivering $2M+ annual revenue impact through comprehensive data consolidation capabilities.
+Key Achievements:
+Developed Client Dashboard full-stack application (C# .NET Core backend + React frontend) processing $500M+ property portfolio data across 1000+ commercial real estate clients
+Engineered complete feature lifecycle: API design (C# Web API), database schema optimization (Azure SQL), React UI implementation, deployment automation
+Built real-time data consolidation pipeline integrating Yardi ERP with Azure cloud, reducing data sync latency from 24 hours to 5 minutes (400% improvement)
+Implemented generative AI use case for lease abstract extraction using Azure Open AI, automating 80% of manual lease document processing (saving 200+ hours/quarter)
+Optimized cloud costs by 35% through intelligent caching (Redis), serverless function tuning, and storage tier optimization
+Delivered responsive React UI with TypeScript, ensuring cross-browser compatibility and mobile responsiveness
+Architected asynchronous processing workflows using Azure Functions, Service Bus, handling high-volume document processing
+Tech Stack: C# .NET Core | React | TypeScript | Azure Function Apps | Azure Storage (Blobs, Queues) | Azure Open AI | Service Bus | APIM | Azure SQL | Azure DevOps | Entity Framework | Redux
+Senior Technical Advisory | Microsoft | Hyderabad | April 2022 – June 2025
+Impact: Drove technical excellence in cloud development and customer success across Azure PaaS, delivering high-impact solutions and contributing 5M+ value through infrastructure optimization and developer enablement.
+Key Achievements:
+Developed enterprise-scale applications for 50+ Azure customers, building resilient cloud-native solutions leveraging Azure Storage, Redis Cache, APIM, and messaging services
+Pioneered Generative AI developer training: designed and delivered 10+ hands-on coding sessions engaging 425+ engineers, establishing internal Gen AI development expertise
+Built C# .NET + Azure Open AI automation tools, creating intelligent case categorization and automated troubleshooting workflows (reducing manual effort by 40%)
+Optimized full-stack application performance: database query tuning, frontend rendering optimization, API response time reduction
+Engineered Azure DevOps infrastructure: built automated deployment pipelines, custom dashboards using Power BI + Dynamics 365, improving deployment reliability by 25%
+Mentored 25+ junior developers, establishing code review standards, architectural patterns, and development best practices; 90% of mentees advanced to senior roles within 18 months
+Led technical training initiatives: created certification paths for cloud development, delivered onboarding for 100+ new developers, reducing time-to-productivity by 30%
+Developed knowledge management system for common patterns using Azure SQL + semantic search, enabling faster problem-solving and solution reuse
+Collaborated with product teams, translating 50+ customer feedback items into feature specifications and technical roadmap items
+Tech Stack: C# .NET Core | Azure Function Apps | React | TypeScript | Azure Storage (Blob, Table, Queue) | Azure Open AI | Semantic Kernel | RAG Patterns | Service Bus | ARM/Terraform | Azure DevOps | Power BI | Azure Monitor | Entity Framework
+Cloud Engineer – Azure PaaS | Microsoft | Hyderabad | November 2019 – April 2022
+Impact: Full-stack application developer specializing in complex cloud-native solutions, building production systems across entire Azure PaaS portfolio.
+Key Achievements:
+Mastered full-stack Azure development: Function Apps, App Services, Azure Storage, Redis, APIM, Messaging (Service Bus, Event Hub, Event Grid), Logic Apps
+Developed end-to-end solutions handling multi-stakeholder requirements from developers to C-suite executives
+Led crisis resolution: diagnosed and fixed production issues across distributed systems, maintaining 99.99% uptime
+Built custom C# .NET solutions and integrations addressing non-standard customer requirements
+Implemented complex architectural patterns: eventual consistency, saga patterns, CQRS, event-driven architectures
+Optimized database queries and cloud resources, reducing costs by 20-30% for customer workloads
+Developed diagnostic tools and dashboards using Azure Portal, Application Insights, and custom C# utilities
+Tech Stack: Microsoft Entra ID | C# .NET Core | Azure Function Apps | Azure Storage | Service Bus | Event Hub | Logic Apps | Azure Redis Cache | APIM | Terraform | Azure DevOps | AKS | SQL Server
+Senior Advisory Consultant – Azure DevOps & Migration | IBM | Pune | June 2019 – November 2019
+Impact: Architected and implemented enterprise-scale CI/CD infrastructure for multi- billion-dollar data modernization initiative.
+Key Achievements:
+Engineered enterprise-grade CI/CD pipelines (Azure DevOps) for migrating Hadoop- based big data workloads to Azure (200+ servers, 50+ PB data)
+Built deployment automation reducing manual release effort by 70%, enabling 5+ deployments per week
+Designed infrastructure orchestration using ARM Templates and Terraform for repeatable, version-controlled deployments
+Developed application modernization strategy: migrating legacy on-premises systems to containerized, cloud-native architecture
+Established Agile tracking framework using Azure Boards, improving project visibility and delivery predictability across 50+ team members
+Optimized migration sequence reducing expected downtime from 2 weeks to 48 hours through careful staging and validation
+Tech Stack: Azure DevOps | Azure Migrate | Azure Landing Zone | Azure SQL Server | App Services | Terraform | Docker | ARM Templates
+Software Engineer – Industrial IoT Platform | Siemens | Pune | October 2017 – June 2019
+Impact: Core platform engineer building Mind Sphere (Siemens' global Industrial IoT platform on Azure), serving 100+ manufacturing enterprises worldwide generating $5M+ addressable revenue.
+Key Achievements:
+Core developer on Mind Sphere: 1000+ active industrial clients, 100,000+ connected IoT devices, 10M+ events/day throughput
+Built Fleet Manager microservice backend (C# .NET) handling real-time telemetry from distributed IoT devices using event-driven patterns
+Engineered resilient data pipeline (Event Hub → Function Apps → Data Lake): ingesting 10M+ events/day with 99.99% uptime SLA
+Developed APIM gateway and REST API endpoints for 50+ external partner integrations, standardizing API contracts and reducing integration time by 60%
+Implemented containerized deployments on App Services, reducing deployment time from 45 minutes to 5 minutes (90% improvement)
+Built real-time dashboards and visualization layers for manufacturing customers using React and Azure data services
+Mentored 3 junior developers on full-stack feature delivery, architectural patterns, and production best practices; all progressed to mid-level roles
+Tech Stack: C# .NET Core | Azure DevOps | Azure SQL Server | App Services | Logic Apps | APIM | Azure Storage (Data Lake) | React | Docker | AKS | Event Hub | Entity Framework
+Senior Developer/Technology Analyst – Azure Integration Projects | Infosys | Pune
+Germany | February 2012 – June 2017
+Impact: Led mission-critical full-stack application and integration development for European energy sector clients, with 6 months onsite in Germany managing complex multi-vendor projects.
+Key Achievements:
+Led development of energy trading and risk management (ETRM) platforms using Azure Service Bus, Logic Apps, Azure SQL, ADF
+Built Structured Pricing Tool backend: processing $1B+ daily energy transactions with sub-second latency requirements
+Developed Energy Economics Platform integrating market data from 10+ external sources, supporting real-time analytics for 200+ trading desk users
+Created responsive web dashboards (ASP.NET, C#, Web API) providing real-time market insights, built with HTML5, Knockout.js, and D3.js
+Engineered single-page applications (SPAs) using .NET Framework, Web API, HTML5, JavaScript for eld operations teams
+Implemented complex business logic: pricing algorithms, risk calculations, market data reconciliation
+Contributed to IAAP Component Store platform: enabling reusable service hosting, reducing time-to-market by 40%, improving developer productivity
+Managed onsite Germany operations (6 months): coordinated across 3 distributed teams, 2 vendors, and complex energy sector requirements
+Mentored 5 offshore team members on enterprise architecture patterns, full-stack development, and cloud best practices; 4 promoted to team lead roles
+Tech Stack: C# .NET Framework & Core | Azure Service Bus | Function Apps | Azure SQL | Azure App Services | ASP.NET | Web API | HTML5/JavaScript/Knockout.js | D3.js | Azure DevOps | Oracle Database | Entity Framework
+Process Automation Developer | Infosys | Pune | January 2017 – October 2017
+Impact: Delivered enterprise process automation solutions for Fortune 500 telecom client, automating 15+ business workflows and reducing operational overhead by 30%.
+Key Achievements:
+Engineered low-code/no-code automation solutions and custom integrations using RPA platform for telecommunications customer
+Automated 15+ mission-critical business processes: billing, order management, customer provisioning, network optimization
+Reduced manual FTE overhead by 30% through intelligent workow automation and bot deployment
+Built monitoring and alerting system for 24/7 bot operations, achieving 99.5% uptime SLA
+Developed exception handling and escalation workflows for complex business rules
+Tech Stack: RPA Platform | Azure Cloud | Business Process Automation | C# .NET
+EDUCATION
+Bachelor of Technology (B.Tech.) in Computer Science and Engineering
+West Bengal University of Technology | 2007 – 2011 | CGPA: 8.37 / 10.0
+ISC (Science) | Don Bosco School, Bandel | 2005 – 2007 | 80%
+CERTIFICATIONS & CREDENTIALS
+Microsoft Developer Certifications
+Exam 487: Developing Microsoft Azure and Web Services (2014)
+Exam 486: Developing ASP.NET MVC Web Applications (2014)
+Exam 483: Programming in C# (2013)
+Exam 480: Programming in HTML5 with JavaScript and CSS3 (2012)
+MCSA: Web Applications (2016)
+Microsoft Certified: Azure AI Fundamentals (2020)
+Professional Certifications
+SAFe 4 Agilist (2019)
+RECOGNITION & AWARDS
+Innovation & Development
+Microsoft Global Hackathon 2023 – Award Winner (Led team of 6 developers)
+Microsoft Global Hackathon 2021 – Award Winner (Led team of 5 developers)
+Technical Excellence
+Architect of Excellence (ACE) 2022 – Best Leadership Team
+Architect of Excellence (ACE) 2021 – Best Team & Star Achiever (FY21 H1)
+Infosys Global Hackathon 2015 – Winner, Pune DC
+Leadership Impact
+Recognized multiple times for technical SME contributions, mentorship, and full- stack development excellence
+Established internal training programs for cloud development adopted org-wide
+TECHNICAL EXPERTISE MATRIX
+ 
+Domain
+Expertise Level
+Years Experience
+Key Projects
+Full Stack Application Development
+Expert
+14
+CRE Dashboard, Mind Sphere IoT, ETRM Systems
+Azure PaaS Development
+Expert
+10+
+Function Apps, App Services, storage, databases
+C# .NET Development
+Expert
+12+
+Backends, enterprise systems, automation tools
+React & Frontend Development
+Advanced
+5+
+Responsive UIs, SPAs, real-time dashboards
+Azure SQL & Database Design
+Advanced
+10+
+Query optimization, schema design, performance tuning
+Microservices & API Design
+Advanced
+8+
+REST APIs, Graph QL, service communication patterns
+Generative AI Development
+Advanced
+3+
+Azure Open AI integration, LLM applications
+DevOps & CI/CD
+Advanced
+8+
+Azure DevOps pipelines, IaC, automated deployments
+Cloud Infrastructure & IaC
+Advanced
+9+
+ARM Templates, Terraform, Landing Zones
+Mentorship & Team Leadership
+Advanced
+5+
+Trained 425+ engineers, managed developer teams
+KEY METRICS & IMPACT
+14 years of full-stack application development on Azure cloud platform
+20+ enterprise applications built and deployed across diverse industries
+200+ complex technical issues resolved in production environments (98% satisfaction)
+425+ engineers trained in Generative AI and cloud development
+5M+ annual cost optimization through infrastructure and application optimization
+35% cloud cost reduction achieved
+25% improvement in team velocity through DevOps automation
+8 junior developers mentored and promoted to leadership positions
+99.99% uptime SLA maintained across production systems
+90% reduction in deployment time using CICD
+80% process automation achieved through AI-driven solutions
+3x hackathon award winner (innovation demonstrated in product development)
+10M+ events processed daily in production IoT systems
+500M+ property portfolio data consolidated in real-time analytics platform
